@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-0047",
+  "policy_id": "P-1012",
+  "vendor_id": "V-010",
+  "incident_type": "RACING_COLLISION",
+  "incident_narrative": "Vehicle collided with barrier during an organized track-day speed event.",
+  "claimed_amount": 12400,
+  "line_items": [
+    {
+      "desc": "parts",
+      "amount": 6200
+    },
+    {
+      "desc": "labor",
+      "amount": 6200
+    }
+  ],
+  "incident_date": "2026-06-11"
+}

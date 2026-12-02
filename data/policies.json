@@ -1,0 +1,1642 @@
+[
+  {
+    "policy_id": "P-1001",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $500.",
+    "coverage_limit": 25000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1001",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1001",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1001",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1001",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1001",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1002",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $75,000. Deductible: $1,000.",
+    "coverage_limit": 75000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1002",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $75,000. Deductible: $250.",
+    "coverage_limit": 75000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1002",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1002",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1002",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1002",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1003",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1003",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1003",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1003",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1003",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1003",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1003",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1004",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $500.",
+    "coverage_limit": 50000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1004",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1004",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1004",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1004",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1004",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1004",
+    "clause_id": "END-FL",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "FLOOD",
+    "section": "Endorsement END-FL Flood Buyback",
+    "text": "Provides flood coverage overriding exclusion 6.3, subject to the endorsement sub-limit and deductible. Limit: $10,000. Deductible: $500.",
+    "coverage_limit": 10000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1005",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1005",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1005",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1005",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1005",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1005",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1006",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $500.",
+    "coverage_limit": 50000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1006",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1006",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1006",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1006",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1006",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1006",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $50,000. Deductible: $500.",
+    "coverage_limit": 50000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1007",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $500.",
+    "coverage_limit": 25000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1007",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1007",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1007",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1007",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1007",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1008",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $75,000. Deductible: $1,000.",
+    "coverage_limit": 75000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1008",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $75,000. Deductible: $250.",
+    "coverage_limit": 75000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1008",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1008",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1008",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1008",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1008",
+    "clause_id": "END-FL",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "FLOOD",
+    "section": "Endorsement END-FL Flood Buyback",
+    "text": "Provides flood coverage overriding exclusion 6.3, subject to the endorsement sub-limit and deductible. Limit: $10,000. Deductible: $500.",
+    "coverage_limit": 10000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1009",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $500.",
+    "coverage_limit": 25000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1009",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1009",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1009",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1009",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1009",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1009",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $25,000. Deductible: $500.",
+    "coverage_limit": 25000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1010",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $75,000. Deductible: $500.",
+    "coverage_limit": 75000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1010",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $75,000. Deductible: $250.",
+    "coverage_limit": 75000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1010",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1010",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1010",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1010",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1011",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1011",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1011",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1011",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1011",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1011",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $500.",
+    "coverage_limit": 50000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $50,000. Deductible: $500.",
+    "coverage_limit": 50000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1012",
+    "clause_id": "END-FL",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "FLOOD",
+    "section": "Endorsement END-FL Flood Buyback",
+    "text": "Provides flood coverage overriding exclusion 6.3, subject to the endorsement sub-limit and deductible. Limit: $10,000. Deductible: $500.",
+    "coverage_limit": 10000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1013",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1013",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1013",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1013",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1013",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1013",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1014",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $75,000. Deductible: $500.",
+    "coverage_limit": 75000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1014",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $75,000. Deductible: $250.",
+    "coverage_limit": 75000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1014",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1014",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1014",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1014",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1015",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $1,000.",
+    "coverage_limit": 25000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1015",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1015",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1015",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1015",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1015",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1015",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $25,000. Deductible: $1,000.",
+    "coverage_limit": 25000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1016",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1016",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1016",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1016",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1016",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1016",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1016",
+    "clause_id": "END-FL",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "FLOOD",
+    "section": "Endorsement END-FL Flood Buyback",
+    "text": "Provides flood coverage overriding exclusion 6.3, subject to the endorsement sub-limit and deductible. Limit: $10,000. Deductible: $500.",
+    "coverage_limit": 10000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1017",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1017",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1017",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1017",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1017",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1017",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1018",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1018",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1018",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1018",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1018",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1018",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1018",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1019",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $1,000.",
+    "coverage_limit": 25000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1019",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1019",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1019",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1019",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1019",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1020",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $500.",
+    "coverage_limit": 25000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1020",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1020",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1020",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1020",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1020",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1020",
+    "clause_id": "END-FL",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "FLOOD",
+    "section": "Endorsement END-FL Flood Buyback",
+    "text": "Provides flood coverage overriding exclusion 6.3, subject to the endorsement sub-limit and deductible. Limit: $10,000. Deductible: $500.",
+    "coverage_limit": 10000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1021",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $75,000. Deductible: $500.",
+    "coverage_limit": 75000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1021",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $75,000. Deductible: $250.",
+    "coverage_limit": 75000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1021",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1021",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1021",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1021",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1021",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $75,000. Deductible: $500.",
+    "coverage_limit": 75000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1022",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $1,000.",
+    "coverage_limit": 25000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1022",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1022",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1022",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1022",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1022",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1023",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $50,000. Deductible: $1,000.",
+    "coverage_limit": 50000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1023",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $50,000. Deductible: $250.",
+    "coverage_limit": 50000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1023",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1023",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1023",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1023",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $1,000.",
+    "coverage_limit": 25000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $25,000. Deductible: $0.",
+    "coverage_limit": 25000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "END-RS",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "Endorsement END-RS Rideshare",
+    "text": "Extends collision coverage to rideshare use. Overrides exclusion 6.2. Collision limit and deductible apply. Limit: $25,000. Deductible: $1,000.",
+    "coverage_limit": 25000,
+    "deductible": 1000
+  },
+  {
+    "policy_id": "P-1024",
+    "clause_id": "END-FL",
+    "clause_kind": "ENDORSEMENT",
+    "incident_type": "FLOOD",
+    "section": "Endorsement END-FL Flood Buyback",
+    "text": "Provides flood coverage overriding exclusion 6.3, subject to the endorsement sub-limit and deductible. Limit: $10,000. Deductible: $500.",
+    "coverage_limit": 10000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1025",
+    "clause_id": "C-COLL",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COLLISION",
+    "section": "4.1 Collision Coverage",
+    "text": "Covers damage to the insured vehicle from collision with another vehicle or object, up to the stated limit after the deductible. Limit: $25,000. Deductible: $500.",
+    "coverage_limit": 25000,
+    "deductible": 500
+  },
+  {
+    "policy_id": "P-1025",
+    "clause_id": "C-COMP",
+    "clause_kind": "COVERAGE",
+    "incident_type": "COMPREHENSIVE",
+    "section": "4.2 Comprehensive Coverage",
+    "text": "Covers theft, vandalism, hail and fire damage to the insured vehicle, up to the stated limit after the deductible. Limit: $25,000. Deductible: $250.",
+    "coverage_limit": 25000,
+    "deductible": 250
+  },
+  {
+    "policy_id": "P-1025",
+    "clause_id": "C-LIAB",
+    "clause_kind": "COVERAGE",
+    "incident_type": "LIABILITY_PD",
+    "section": "5.1 Property Damage Liability",
+    "text": "Covers damage the insured causes to third-party property, up to the stated limit. No deductible applies to liability payments. Limit: $10,000. Deductible: $0.",
+    "coverage_limit": 10000,
+    "deductible": 0
+  },
+  {
+    "policy_id": "P-1025",
+    "clause_id": "E-RACE",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RACING_COLLISION",
+    "section": "6.1 Racing Exclusion",
+    "text": "No coverage for any incident occurring during racing, track days, or speed contests.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1025",
+    "clause_id": "E-COMM",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "RIDESHARE_COLLISION",
+    "section": "6.2 Commercial Use Exclusion",
+    "text": "No coverage while the vehicle is used for rideshare or delivery for hire, unless endorsement END-RS is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  },
+  {
+    "policy_id": "P-1025",
+    "clause_id": "E-FLOOD",
+    "clause_kind": "EXCLUSION",
+    "incident_type": "FLOOD",
+    "section": "6.3 Flood Exclusion",
+    "text": "Flood and water inundation damage is excluded unless endorsement END-FL is attached.",
+    "coverage_limit": null,
+    "deductible": null
+  }
+]

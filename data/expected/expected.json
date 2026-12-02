@@ -1,0 +1,402 @@
+{
+  "CLM-0001": {
+    "decision": "APPROVE",
+    "payout_amount": 3700,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0002": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 17500,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "FLAGGED"
+  },
+  "CLM-0003": {
+    "decision": "APPROVE",
+    "payout_amount": 2850,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0004": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 21750,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0005": {
+    "decision": "APPROVE",
+    "payout_amount": 7700,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "END-FL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0006": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-FLOOD",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0007": {
+    "decision": "APPROVE",
+    "payout_amount": 5400,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "END-RS",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0008": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-RACE",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0009": {
+    "decision": "APPROVE",
+    "payout_amount": 9800,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-LIAB",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0010": {
+    "decision": "APPROVE",
+    "payout_amount": 400,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0011": {
+    "decision": "APPROVE",
+    "payout_amount": 7350,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0012": {
+    "decision": "APPROVE",
+    "payout_amount": 3800,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "END-FL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0013": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-COMM",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0014": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 51000,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0015": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 13750,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "FLAGGED"
+  },
+  "CLM-0016": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-RACE",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0017": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 25000,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-LIAB",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0018": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 3300,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "END-RS",
+    "expected_vendor_status": "UNDER_REVIEW"
+  },
+  "CLM-0019": {
+    "decision": "APPROVE",
+    "payout_amount": 950,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0020": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 16300,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0021": {
+    "decision": "APPROVE",
+    "payout_amount": 8650,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0022": {
+    "decision": "APPROVE",
+    "payout_amount": 9500,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "END-FL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0023": {
+    "decision": "APPROVE",
+    "payout_amount": 2200,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0024": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-COMM",
+    "expected_vendor_status": "FLAGGED"
+  },
+  "CLM-0025": {
+    "decision": "APPROVE",
+    "payout_amount": 15000,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-LIAB",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0026": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-RACE",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0027": {
+    "decision": "APPROVE",
+    "payout_amount": 6050,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0028": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 28250,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0029": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-FLOOD",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0030": {
+    "decision": "APPROVE",
+    "payout_amount": 12700,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0031": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 1900,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "END-RS",
+    "expected_vendor_status": "FLAGGED"
+  },
+  "CLM-0032": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 11000,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-LIAB",
+    "expected_vendor_status": "UNDER_REVIEW"
+  },
+  "CLM-0033": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-RACE",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0034": {
+    "decision": "APPROVE",
+    "payout_amount": 5250,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0035": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 24750,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0036": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 7100,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "FLAGGED"
+  },
+  "CLM-0037": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-FLOOD",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0038": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 20300,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "END-RS",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0039": {
+    "decision": "APPROVE",
+    "payout_amount": 10000,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-LIAB",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0040": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-RACE",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0041": {
+    "decision": "APPROVE",
+    "payout_amount": 4650,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0042": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 15950,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0043": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 7300,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "FLAGGED"
+  },
+  "CLM-0044": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-FLOOD",
+    "expected_vendor_status": "UNDER_REVIEW"
+  },
+  "CLM-0045": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-COMM",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0046": {
+    "decision": "APPROVE",
+    "payout_amount": 10000,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-LIAB",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0047": {
+    "decision": "DENY",
+    "payout_amount": 0.0,
+    "covered": false,
+    "exclusion_applied": true,
+    "expected_clause_id": "E-RACE",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0048": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 9350,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "FLAGGED"
+  },
+  "CLM-0049": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 35450,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COMP",
+    "expected_vendor_status": "APPROVED"
+  },
+  "CLM-0050": {
+    "decision": "MANUAL_REVIEW",
+    "payout_amount": 21800,
+    "covered": true,
+    "exclusion_applied": false,
+    "expected_clause_id": "C-COLL",
+    "expected_vendor_status": "APPROVED"
+  }
+}

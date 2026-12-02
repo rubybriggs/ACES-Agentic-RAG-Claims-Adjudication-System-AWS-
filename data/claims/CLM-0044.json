@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-0044",
+  "policy_id": "P-1009",
+  "vendor_id": "V-007",
+  "incident_type": "FLOOD",
+  "incident_narrative": "Flash flood inundated parked vehicle to dashboard level; water damage to engine and interior.",
+  "claimed_amount": 10700,
+  "line_items": [
+    {
+      "desc": "parts",
+      "amount": 5350
+    },
+    {
+      "desc": "labor",
+      "amount": 5350
+    }
+  ],
+  "incident_date": "2026-07-18"
+}

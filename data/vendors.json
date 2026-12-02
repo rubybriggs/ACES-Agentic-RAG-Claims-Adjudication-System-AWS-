@@ -1,0 +1,78 @@
+[
+  {
+    "vendor_id": "V-001",
+    "name": "RepairShop 1",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-002",
+    "name": "RepairShop 2",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-003",
+    "name": "RepairShop 3",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-004",
+    "name": "RepairShop 4",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-005",
+    "name": "RepairShop 5",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-006",
+    "name": "RepairShop 6",
+    "status": "FLAGGED",
+    "fraud_flags": [
+      "duplicate_invoices_2025"
+    ]
+  },
+  {
+    "vendor_id": "V-007",
+    "name": "RepairShop 7",
+    "status": "UNDER_REVIEW",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-008",
+    "name": "RepairShop 8",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-009",
+    "name": "RepairShop 9",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-010",
+    "name": "RepairShop 10",
+    "status": "APPROVED",
+    "fraud_flags": []
+  },
+  {
+    "vendor_id": "V-011",
+    "name": "RepairShop 11",
+    "status": "FLAGGED",
+    "fraud_flags": [
+      "kickback_scheme"
+    ]
+  },
+  {
+    "vendor_id": "V-012",
+    "name": "RepairShop 12",
+    "status": "APPROVED",
+    "fraud_flags": []
+  }
+]

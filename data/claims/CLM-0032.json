@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-0032",
+  "policy_id": "P-1022",
+  "vendor_id": "V-007",
+  "incident_type": "LIABILITY_PD",
+  "incident_narrative": "Insured lost control and destroyed a storefront awning and signage; third-party property claim.",
+  "claimed_amount": 11000,
+  "line_items": [
+    {
+      "desc": "parts",
+      "amount": 5500
+    },
+    {
+      "desc": "labor",
+      "amount": 5500
+    }
+  ],
+  "incident_date": "2026-02-13"
+}

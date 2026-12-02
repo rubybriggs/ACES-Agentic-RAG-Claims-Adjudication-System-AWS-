@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-0034",
+  "policy_id": "P-1024",
+  "vendor_id": "V-009",
+  "incident_type": "HAIL",
+  "incident_narrative": "Severe hailstorm dented hood, roof and cracked windshield while vehicle was parked.",
+  "claimed_amount": 5500,
+  "line_items": [
+    {
+      "desc": "parts",
+      "amount": 2750
+    },
+    {
+      "desc": "labor",
+      "amount": 2750
+    }
+  ],
+  "incident_date": "2026-09-15"
+}

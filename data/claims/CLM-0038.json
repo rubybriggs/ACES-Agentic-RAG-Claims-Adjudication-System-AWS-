@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-0038",
+  "policy_id": "P-1003",
+  "vendor_id": "V-001",
+  "incident_type": "RIDESHARE_COLLISION",
+  "incident_narrative": "Collision occurred while driver was logged into a rideshare app with a passenger aboard.",
+  "claimed_amount": 21300,
+  "line_items": [
+    {
+      "desc": "parts",
+      "amount": 10650
+    },
+    {
+      "desc": "labor",
+      "amount": 10650
+    }
+  ],
+  "incident_date": "2026-07-16"
+}

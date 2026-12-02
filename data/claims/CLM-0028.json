@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-0028",
+  "policy_id": "P-1018",
+  "vendor_id": "V-003",
+  "incident_type": "THEFT",
+  "incident_narrative": "Vehicle stolen from driveway overnight; recovered stripped, catalytic converter and wheels missing.",
+  "claimed_amount": 28500,
+  "line_items": [
+    {
+      "desc": "parts",
+      "amount": 14250
+    },
+    {
+      "desc": "labor",
+      "amount": 14250
+    }
+  ],
+  "incident_date": "2026-02-12"
+}

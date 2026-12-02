@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-0043",
+  "policy_id": "P-1008",
+  "vendor_id": "V-006",
+  "incident_type": "COLLISION",
+  "incident_narrative": "Insured vehicle struck a guardrail on I-95 during rain; front-end damage, no injuries.",
+  "claimed_amount": 8300,
+  "line_items": [
+    {
+      "desc": "parts",
+      "amount": 4150
+    },
+    {
+      "desc": "labor",
+      "amount": 4150
+    }
+  ],
+  "incident_date": "2026-01-14"
+}
