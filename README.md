@@ -4,6 +4,24 @@
 ACES is a production-grade, multi-agent RAG pipeline that automates auto-insurance claims adjudication on AWS. Built 100% via AWS CDK (zero console-created resources), it demonstrates how LLMs can safely operate in regulated financial environments when constrained by deterministic code.
 Core Design Law: The model interprets; the code computes. The LLM identifies applicable policy clauses and exclusions, but Python strictly enforces arithmetic, payout limits, citation grounding, and hallucination checks. The model never invents a dollar figure.
 
+## Architecture
+
+```mermaid
+flowchart TD
+    S3C["S3: claims/{id}.json"] --> LC["LoadClaim (IngestionFn)<br/>schema + OCR-confidence gate"]
+    LC --> RC["RetrieveClauses (RetrieverFn)<br/>Titan v2 embed → hybrid BM25+kNN, RRF top-6"]
+    RC --> EC["EvaluateCoverage (AgentFn)<br/>vendor tool → Nova Pro Converse + Guardrails<br/>code validates citations & computes payout"]
+    EC --> CH{"requires_manual_review?"}
+    CH -- "no" --> FO["FormatOutput → CoverageRecommendation"]
+    CH -- "yes" --> WA["WaitForApproval<br/>SNS publish, WAIT_FOR_TASK_TOKEN (1h)"]
+    WA --> HR["Human reviewer<br/>email notice + SQS reviewer CLI"]
+    HR -- "approve / deny / timeout" --> AD["ApplyDecisionFn<br/>fail-safe merge + audit write"]
+    AD --> FO2["Final recommendation"]
+    RC -.-> OS[("OpenSearch Serverless<br/>aces-clauses")]
+    EC -.-> DDB[("DynamoDB VendorTable")]
+    EC -.-> BR[("Bedrock: Nova Pro + Titan v2<br/>+ Guardrails (PII anonymize)")]
+    EC -.-> AU[("S3 audit/ immutable trail")]
+
 **Tech Stack & Configuration**
 1. **Orchestration**: AWS Step Functions (Standard) with X-Ray tracing.
 2. **Compute**: 4 AWS Lambda functions in private VPC subnets (NAT egress).
