@@ -52,21 +52,6 @@ Backed by a deterministic pytest harness (50 claims, 303 assertions) running end
 3.	Tool Execution Accuracy: 100.00% (DynamoDB vendor lookups)
 4.	Hallucination Rate: 0.00% (Zero invented clauses, flags, or dollar amounts)
 
-# **Quick Start**
- 1. Deploy infrastructure
-cdk deploy ACES-NetworkStack ACES-DataStack ACES-ComputeStack \
-  -c approval_email=your@email.com
-
- 2. Generate deterministic dataset & seed AWS
-python scripts/generate_dataset.py
-python scripts/setup_aws.py
-
- 3. Run the evaluation harness
-pytest tests/ -v -s
-
- 4. Iterate instantly using the local evaluation cache
-$env:ACES_EVAL_REUSE="1"; pytest tests/ -q
-
 # **Failure Modes & Mitigations**
 Building enterprise AI requires anticipating edge cases. ACES handles:
 
@@ -94,3 +79,32 @@ a.	Compute Limits: AgentFn Lambda timeout is 120s; Converse maxTokens=1200, temp
 b.	Fail-Safe Logic: Two-attempt schema self-correction. A second failure yields a fail-safe recommendation (confidence 0.0 → → LOW_CONFIDENCE → → human review). Never a silent wrong answer. 
 
 c.	HITL Timeout: The state machine has a 2h ceiling. The HITL wait expires at exactly 1 hour → → catches States.Timeout → → routes to ExpirePath → → DENY with APPROVAL_TIMEOUT. (A missing human can never cause a payout).
+
+
+# **Quick Start & Runbook**
+ 1. Deploy infrastructure
+cdk deploy ACES-NetworkStack ACES-DataStack ACES-ComputeStack \
+  -c approval_email=your@email.com
+
+ 2. Generate deterministic dataset & seed AWS
+python scripts/generate_dataset.py
+python scripts/setup_aws.py
+
+ 3. Run single claim or full regression
+python scripts\run_claim.py CLM-0001
+python scripts\run_claim.py --all --auto-review
+
+ 4. Manage Human-in-the-Loop
+python scripts\review_claim.py --list
+python scripts\review_claim.py CLM-0002 --approve --comment "verified"
+ 
+ 5. Run the evaluation harness
+pytest tests/ -v -s
+$env:ACES_EVAL_REUSE="1"; pytest tests/ -q
+
+# **Repository Layout**
+stacks/             # CDK stacks (Network, Data, Compute)
+lambda_functions/   # ingestion/, retriever/, agent_logic/, hitl_callback/
+scripts/            # generate_dataset.py, setup_aws.py, run_claim.py, review_claim.py, diagnose.py
+tests/              # conftest.py, test_pipeline.py, test_retrieval.py, test_tools.py, test_hallucination.py
+data/               # policies.json, vendors.json, claims/, expected/, eval_cache.json
