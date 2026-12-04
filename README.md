@@ -103,8 +103,9 @@ pytest tests/ -v -s
 $env:ACES_EVAL_REUSE="1"; pytest tests/ -q
 
 # **Repository Layout**
-stacks/             # CDK stacks (Network, Data, Compute)
-lambda_functions/   # ingestion/, retriever/, agent_logic/, hitl_callback/
-scripts/            # generate_dataset.py, setup_aws.py, run_claim.py, review_claim.py, diagnose.py
-tests/              # conftest.py, test_pipeline.py, test_retrieval.py, test_tools.py, test_hallucination.py
-data/               # policies.json, vendors.json, claims/, expected/, eval_cache.json
+
+1. stacks/             # CDK stacks (Network, Data, Compute)
+2. lambda_functions/   # ingestion/, retriever/, agent_logic/, hitl_callback/
+3. scripts/            # generate_dataset.py, setup_aws.py, run_claim.py, review_claim.py, diagnose.py
+4. tests/              # conftest.py, test_pipeline.py, test_retrieval.py, test_tools.py, test_hallucination.py
+5. data/               # policies.json, vendors.json, claims/, expected/, eval_cache.json
