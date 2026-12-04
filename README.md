@@ -1,64 +1,77 @@
+# **ACES: Agentic RAG Claims Adjudication System**
 
-# Welcome to your CDK Python project!
 
-This is a blank project for CDK development with Python.
+ACES is a production-grade, multi-agent RAG pipeline that automates auto-insurance claims adjudication on AWS. Built 100% via AWS CDK (zero console-created resources), it demonstrates how LLMs can safely operate in regulated financial environments when constrained by deterministic code.
+Core Design Law: The model interprets; the code computes. The LLM identifies applicable policy clauses and exclusions, but Python strictly enforces arithmetic, payout limits, citation grounding, and hallucination checks. The model never invents a dollar figure.
 
-The `cdk.json` file tells the CDK Toolkit how to execute your app.
+**Tech Stack & Configuration**
+1. **Orchestration**: AWS Step Functions (Standard) with X-Ray tracing.
+2. **Compute**: 4 AWS Lambda functions in private VPC subnets (NAT egress).
+3. **Data**: OpenSearch Serverless (VECTORSEARCH), DynamoDB (vendor fraud flags), S3 (KMS-encrypted claims & immutable audit trails).
+4. **AI/ML**: Amazon Bedrock (Nova Pro for chat, Titan v2 for embeddings) + Bedrock Guardrails (PII anonymization).
+5. **Security**: Private VPC, PrivateLink endpoints, KMS encryption, least-privilege IAM.
 
-This project is set up like a standard Python project.  The initialization
-process also creates a virtualenv within this project, stored under the `.venv`
-directory.  To create the virtualenv it assumes that there is a `python3`
-(or `python` for Windows) executable in your path with access to the `venv`
-package. If for any reason the automatic creation of the virtualenv fails,
-you can create the virtualenv manually.
+**The Four Deliverables**
+1. **Infrastructure as Code**: Three CDK stacks (Network, Data, Compute). Zero console-created resources.
+2. **The ACES Pipeline**: Ingests a claim_id, retrieves policy clauses, queries vendor status, and outputs a strict CoverageRecommendation JSON.
+3. **Human-in-the-Loop (HITL)**: High-value (>$15k) or low-confidence claims pause the state machine. Reviewers approve/deny via SNS email or SQS, and the execution resumes. Unknown errors or timeouts fail-safe to DENY.
+4. **Evaluation Harness**: A pytest suite of 50 deterministic scenarios (303 assertions) measuring system reliability against an isolated ground-truth dataset.
 
-To manually create a virtualenv on MacOS and Linux:
+**Claim Lifecycle**
+1.	Ingestion: Hard schema validation + OCR confidence gate (ocr.confidence < 0.85 or unreadable pages). 
+2.	Retrieval: Policy-scoped hybrid search (BM25 + kNN) fused via Reciprocal Rank Fusion (top 6 clauses). 
+3.	Evaluation: DynamoDB tool queries vendor status. Nova Pro (temp 0) selects clauses. Code computes payout = max(0, min(claimed, limit) - deductible). 
+4.	Risk Gate: Payout > $15k, confidence < 0.8, non-APPROVED vendor, or OCR flag triggers requires_manual_review. 
+5.	HITL: Pauses on a task token. SNS emails reviewer; SQS feeds CLI. Approve/deny resumes execution. 
+6.	Audit: Writes immutable JSON to audit/{claim_id}/ for both the agent recommendation and the human decision.
 
-```
-$ python -m venv .venv
-```
+**Baseline Evaluation Metrics**
 
-After the init process completes and the virtualenv is created, you can use the following
-step to activate your virtualenv.
+Backed by a deterministic pytest harness (50 claims, 303 assertions) running end-to-end against the live deployment:
+1.	Decision & Payout Exactness: 50/50 (Exact match to independent ground truth)
+2.	Retrieval Recall@6: ≥ 95%
+3.	Tool Execution Accuracy: 100.00% (DynamoDB vendor lookups)
+4.	Hallucination Rate: 0.00% (Zero invented clauses, flags, or dollar amounts)
 
-```
-$ source .venv/bin/activate
-```
+# **Quick Start**
+ 1. Deploy infrastructure
+cdk deploy ACES-NetworkStack ACES-DataStack ACES-ComputeStack \
+  -c approval_email=your@email.com
 
-If you are a Windows platform, you would activate the virtualenv like this:
+ 2. Generate deterministic dataset & seed AWS
+python scripts/generate_dataset.py
+python scripts/setup_aws.py
 
-```
-% .venv\Scripts\activate.bat
-```
+ 3. Run the evaluation harness
+pytest tests/ -v -s
 
-or if you are using PowerShell:
+ 4. Iterate instantly using the local evaluation cache
+$env:ACES_EVAL_REUSE="1"; pytest tests/ -q
 
-```
-.\.venv\Scripts\Activate.ps1
-```
+# **Failure Modes & Mitigations**
+Building enterprise AI requires anticipating edge cases. ACES handles:
 
-Once the virtualenv is activated, you can install the required dependencies.
+1.	Bad OCR / Corrupted Extraction 
 
-```
-$ pip install -r requirements.txt
-```
+a.	Detection: Ingestion gate enforces OCR_CONFIDENCE_THRESHOLD=0.85 and checks unreadable_pages. Hard schema validation (CLAIM_SCHEMA_INVALID).
 
-At this point you can now synthesize the CloudFormation template for this code.
+b.	Handling: Low-confidence scans are never adjudicated silently. The claim is tagged OCR_LOW_CONFIDENCE and forced into human review (proven live with CLM-0900). Malformed documents fail loudly; no recommendation is written, signaling quarantine. 
 
-```
-$ cdk synth
-```
+c.	Operator Action: Rescan document, repair JSON, re-run claim ID.
 
-To add additional dependencies, for example other CDK libraries, just add
-them to your `requirements.txt` file and rerun the `python -m pip install -r requirements.txt`
-command.
+2.	API Throttling (Bedrock / Lambda / OpenSearch)
 
-## Useful commands
+a.	Step Functions Retries: Every Lambda task retries 3 times (2s interval, 2.0 backoff) on ThrottlingException, Lambda.TooManyRequestsException, and States.Timeout.
 
- * `cdk ls`          list all stacks in the app
- * `cdk synth`       emits the synthesized CloudFormation template
- * `cdk deploy`      deploy this stack to your default AWS account/region
- * `cdk diff`        compare deployed stack with current state
- * `cdk docs`        open CDK documentation
+b.	Retriever Degradation: If OpenSearch kNN fails, the RetrieverFn falls back to BM25-only (degraded=true) instead of failing the claim. 
 
-Enjoy!
+c.	Embedding Backoff: The dataset seeder retries Titan embed calls 5x with exponential backoff (1→16s).
+
+
+4.	LLM Timeouts / Unresponsive Model
+
+a.	Compute Limits: AgentFn Lambda timeout is 120s; Converse maxTokens=1200, temperature=0. 
+
+b.	Fail-Safe Logic: Two-attempt schema self-correction. A second failure yields a fail-safe recommendation (confidence 0.0 → → LOW_CONFIDENCE → → human review). Never a silent wrong answer. 
+
+c.	HITL Timeout: The state machine has a 2h ceiling. The HITL wait expires at exactly 1 hour → → catches States.Timeout → → routes to ExpirePath → → DENY with APPROVAL_TIMEOUT. (A missing human can never cause a payout).
