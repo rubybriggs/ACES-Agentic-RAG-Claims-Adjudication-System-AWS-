@@ -9,18 +9,19 @@ Core Design Law: The model interprets; the code computes. The LLM identifies app
 ```mermaid
 flowchart TD
     S3C["S3: claims/{id}.json"] --> LC["LoadClaim (IngestionFn)<br/>schema + OCR-confidence gate"]
-    LC --> RC["RetrieveClauses (RetrieverFn)<br/>Titan v2 embed → hybrid BM25+kNN, RRF top-6"]
-    RC --> EC["EvaluateCoverage (AgentFn)<br/>vendor tool → Nova Pro Converse + Guardrails<br/>code validates citations & computes payout"]
+    LC --> RC["RetrieveClauses (RetrieverFn)<br/>Titan v2 embed, hybrid BM25+kNN, RRF top-6"]
+    RC --> EC["EvaluateCoverage (AgentFn)<br/>vendor tool, Nova Pro Converse + Guardrails<br/>code validates citations and computes payout"]
     EC --> CH{"requires_manual_review?"}
-    CH -- "no" --> FO["FormatOutput → CoverageRecommendation"]
-    CH -- "yes" --> WA["WaitForApproval<br/>SNS publish, WAIT_FOR_TASK_TOKEN (1h)"]
+    CH -->|"no"| FO["FormatOutput: CoverageRecommendation"]
+    CH -->|"yes"| WA["WaitForApproval<br/>SNS publish, WAIT_FOR_TASK_TOKEN (1h)"]
     WA --> HR["Human reviewer<br/>email notice + SQS reviewer CLI"]
-    HR -- "approve / deny / timeout" --> AD["ApplyDecisionFn<br/>fail-safe merge + audit write"]
+    HR -->|"approve / deny / timeout"| AD["ApplyDecisionFn<br/>fail-safe merge + audit write"]
     AD --> FO2["Final recommendation"]
-    RC -.-> OS[("OpenSearch Serverless<br/>aces-clauses")]
+    RC -.-> OS[("OpenSearch Serverless: aces-clauses")]
     EC -.-> DDB[("DynamoDB VendorTable")]
-    EC -.-> BR[("Bedrock: Nova Pro + Titan v2<br/>+ Guardrails (PII anonymize)")]
+    EC -.-> BR[("Bedrock: Nova Pro + Titan v2 + Guardrails")]
     EC -.-> AU[("S3 audit/ immutable trail")]
+```
 
 **Tech Stack & Configuration**
 1. **Orchestration**: AWS Step Functions (Standard) with X-Ray tracing.
