@@ -48,7 +48,8 @@ class ComputeStack(Stack):
             code=_lambda.Code.from_asset("lambda_functions/ingestion"),
             vpc=vpc, vpc_subnets=PRIVATE_SUBNETS,
             timeout=Duration.seconds(30), memory_size=512,
-            environment={"BUCKET_NAME": claims_bucket.bucket_name})
+            environment={"BUCKET_NAME": claims_bucket.bucket_name,
+                         "OCR_CONFIDENCE_THRESHOLD": "0.85"})
         claims_bucket.grant_read(ingestion_fn)
 
         retriever_fn = _lambda.Function(self, "RetrieverFn",

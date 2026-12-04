@@ -1,0 +1,10 @@
+{
+  "claim_id": "CLM-0900",
+  "policy_id": "P-1001",
+  "vendor_id": "V-001",
+  "incident_type": "COLLISION",
+  "incident_narrative": "Scanned adjuster notes; several fields reconstructed from a low-quality scan.",
+  "claimed_amount": 5000,
+  "line_items": [{"desc": "parts", "amount": 2500}, {"desc": "labor", "amount": 2500}],
+  "ocr": {"confidence": 0.62, "unreadable_pages": [2]}
+}

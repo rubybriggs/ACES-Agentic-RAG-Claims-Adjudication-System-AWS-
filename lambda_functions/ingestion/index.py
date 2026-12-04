@@ -22,4 +22,9 @@ def handler(event, context):
         raise ValueError(f"CLAIM_SCHEMA_INVALID: missing {missing}")
     if claim["claim_id"] != claim_id:
         raise ValueError("CLAIM_ID_MISMATCH")
+    ocr = claim.get("ocr") or {}
+    conf = ocr.get("confidence")
+    low = (conf is not None and
+           float(conf) < float(os.environ.get("OCR_CONFIDENCE_THRESHOLD", "0.85")))
+    claim["ocr_low_confidence"] = bool(low or ocr.get("unreadable_pages"))
     return {"claim": claim}

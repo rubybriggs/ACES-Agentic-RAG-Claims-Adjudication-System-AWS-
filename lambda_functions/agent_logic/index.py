@@ -91,6 +91,8 @@ def handler(event, context):
     reasons = list(flags)
     if vendor.get("status") != "APPROVED":
         reasons.append(f"VENDOR_{vendor.get('status')}")
+    if claim.get("ocr_low_confidence"):
+        reasons.append("OCR_LOW_CONFIDENCE")    
     if payout > float(os.environ["MANUAL_REVIEW_THRESHOLD"]):
         reasons.append("PAYOUT_ABOVE_THRESHOLD")
     if float(d["confidence"]) < float(os.environ["CONFIDENCE_THRESHOLD"]):
